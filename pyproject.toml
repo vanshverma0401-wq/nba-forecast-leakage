@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nba-evaluation-study"
+version = "0.1.0"
+description = "A reproducible study of information leakage in NBA forecasts."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.9,<4",
+    "nba-api>=1.10,<2",
+    "pytest>=8,<10",
+    "reportlab>=4,<5",
+    "requests>=2.32,<3",
+    "scikit-learn>=1.7,<2",
+    "scipy>=1.15,<2",
+]
+
+[project.optional-dependencies]
+neural = ["keras>=3,<4", "jax>=0.7,<1"]
+
+[project.scripts]
+nba-study = "nba_study.ingest:main"
+nba-draft = "nba_study.draft:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "src/**/*.py" }]

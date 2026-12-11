@@ -1,0 +1,28 @@
+{
+  "macos_full_study": {
+    "revision": "daf172fac7edd811a163bbb9b4384d1b61b5c965",
+    "platform": "Darwin arm64",
+    "verified": true,
+    "network_attempts": 0,
+    "archived_record_sha256": "73c55b7fecdbcc964496303ed796e3c76283de1125f97da920d87ee8ef124542",
+    "tables": 65
+  },
+  "ubuntu_native_refit": {
+    "revision": "a1869756abaa904c7799044ee5dab8ce9e5bea3c",
+    "platform": "Linux aarch64",
+    "verified": false,
+    "network_attempts": 0,
+    "failed_comparisons": 4,
+    "archived_record_sha256": "82987a654f6fbc982d610d07a18a6da761de5b5c4b6f1c327e26dc8eeb647157",
+    "tables": 65
+  },
+  "original_prospective_replay": {
+    "verified": true,
+    "status": "matched",
+    "new_model_fits": 0,
+    "strict_features_equal_exactly": true,
+    "max_feature_error": 0.0,
+    "max_probability_error": 0.0,
+    "archived_record_sha256": "980c47ccb5f9ce8466cba80a40353531bf12572bc8e2ee45d3f5b764bf881906"
+  }
+}

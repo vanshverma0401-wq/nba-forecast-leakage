@@ -1,0 +1,2 @@
+model,seed,season_id,metric,contrast,n_games,estimate,lower_95,upper_95,bootstrap_reps,block_days,primary,design_commit
+logistic,averaged,all,log_loss,retrospective_total_gain,1230,0.0008558265149422197,-0.000561739481277995,0.0022193982392636744,6000,14,True,92c3913

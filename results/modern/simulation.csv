@@ -1,0 +1,7 @@
+scenario,method,simulations,games_per_simulation,bootstrap_reps,true_marginal_accuracy,nominal_coverage,covered,empirical_coverage,monte_carlo_se
+independent,games,200,504,1000,0.6,0.95,188,0.94,0.01679285562374667
+independent,weeks,200,504,1000,0.6,0.95,182,0.91,0.02023610634484806
+independent,blocks,200,504,1000,0.6,0.95,175,0.875,0.023385358667337135
+shared_weekly_shocks,games,200,504,1000,0.6,0.95,105,0.525,0.035311117229563836
+shared_weekly_shocks,weeks,200,504,1000,0.6,0.95,189,0.945,0.016120638945153514
+shared_weekly_shocks,blocks,200,504,1000,0.6,0.95,175,0.875,0.023385358667337135

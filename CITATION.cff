@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the working paper (December 2026)."
+title: "Information leakage in NBA win probability forecasts"
+type: software
+authors:
+  - family-names: Verma
+    given-names: Vansh
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/vanshverma0401-wq/nba-forecast-leakage"
+date-released: 2026-12-11

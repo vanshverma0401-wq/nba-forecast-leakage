@@ -1,0 +1,6 @@
+season_id,target_games,train_games,swap_count,seed,masked_mutation_invariant,ordinary_feedback_rows,ordinary_feedback_columns,matched_training_ids,matched_training_labels,schedule_features_unchanged,target_features_identical,canonical_frozen_feature_parity,design_commit
+22021,242,8772,246,2063,True,246,"[""elo_diff"", ""recent_win_rate_diff"", ""season_win_rate_diff"", ""season_margin_diff""]",True,True,True,True,True,0b12c24
+22022,243,10016,246,2064,True,246,"[""elo_diff"", ""recent_win_rate_diff"", ""season_win_rate_diff"", ""season_margin_diff""]",True,True,True,True,True,0b12c24
+22023,237,11237,246,2065,True,246,"[""elo_diff"", ""recent_win_rate_diff"", ""season_win_rate_diff"", ""season_margin_diff""]",True,True,True,True,True,0b12c24
+22024,241,12463,246,2066,True,246,"[""elo_diff"", ""recent_win_rate_diff"", ""season_win_rate_diff"", ""season_margin_diff""]",True,True,True,True,True,0b12c24
+22025,251,13681,246,2067,True,246,"[""elo_diff"", ""recent_win_rate_diff"", ""season_win_rate_diff"", ""season_margin_diff""]",True,True,True,True,True,0b12c24

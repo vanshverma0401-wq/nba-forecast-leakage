@@ -1,0 +1,17 @@
+{
+  "code_commit_before_scoring": "1d4d2ceb19ba592fcf0ddd97d70bba565de5ca30",
+  "analysis_plan_sha256": "ecd83d53fa1845b6d1850b3dde9a752868460b39670a5a84a324d7e8ac956ee1",
+  "dependencies_sha256": "06addd19deca4667bc79bb239d9ed7346f8c4f3e8fab0a34108483d9829bbd20",
+  "input_sha256": {
+    "declared_test_ids.csv": "0b36a58d9c045cb745e57ce646257f0e9d06c4a2ce8879dabac6a5f487674ea9",
+    "data_provenance.csv": "10e6fe81cd1ac7da747b84ecd42734af60841032caf70b4f112180abb790b105",
+    "features.csv.gz": "5f50353775601f9de785e14f0346fcf37f4749f10cabedfa4ed02d4fba39f513"
+  },
+  "core_sha256": {
+    "datasets.py": "89882fd871cfde41c8be1458d8d750bf288aec681eb009411c03490b52fbe681",
+    "neutral.py": "0fabfaa67e1fd3b2363fd46b6d50ea11c06edf971f8654ccae33a36edcbf611a",
+    "features.py": "8613129fe4a92297bef11f45ca21afce2793aef8bf1fdf1f7e69b3ab25932259",
+    "experiments.py": "65c0c78c8d40a8e02816eb2f359f45ec1b1c8845e9f627a15709917e40a88e44",
+    "inference.py": "da9d6a5769b4b33d2e0208f3230f73a92bb27fad91e3a2e7782718111e4c88ba"
+  }
+}
