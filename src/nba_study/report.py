@@ -332,6 +332,7 @@ def _pdf(markdown, directory, *, filename="research-draft-v1.pdf",
                    for value in row] for i, row in enumerate(cells)]
         layout = Table(values, colWidths=[456 * w/sum(widths) for w in widths], repeatRows=1, hAlign="LEFT")
         layout.setStyle(TableStyle([
+            ("FONTNAME", (0, 0), (-1, -1), "StudySans"),
             ("BACKGROUND", (0, 0), (-1, 0), accent),
             ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, soft]),
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -376,14 +377,15 @@ def _pdf(markdown, directory, *, filename="research-draft-v1.pdf",
         canvas.setStrokeColor(colors.HexColor("#ccd9dc"))
         canvas.line(72, 43, 540, 43)
         canvas.setFillColor(accent)
-        canvas.setFont("Helvetica", 8)
+        canvas.setFont("StudySans", 8)
         canvas.drawString(72, 29, footer_text)
         canvas.drawRightString(540, 29, str(document.page))
         canvas.restoreState()
 
     doc = SimpleDocTemplate(str(directory / filename), topMargin=53, bottomMargin=57,
                             leftMargin=72, rightMargin=72, title="Information leakage in NBA win probability forecasts",
-                            author="Vansh Verma", pageCompression=1)
+                            author="Vansh Verma", pageCompression=1,
+                            initialFontName="StudySans")
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
 

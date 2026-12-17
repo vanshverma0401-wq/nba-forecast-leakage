@@ -14,6 +14,7 @@ jobs:
       - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
         with:
           version: "0.13.10"
+      - run: python3 scripts/verify_public_manifest.py
       - run: uv python install
       - run: uv sync --locked --no-editable
       - run: uv run --locked --no-editable python -m pytest -q
